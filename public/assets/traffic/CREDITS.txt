@@ -1,0 +1,33 @@
+HOTLINE / APEX civilian fleet
+
+avenue-sedan: "Toyota Camry 40" by Ford mondeo (@tnikita)
+https://sketchfab.com/3d-models/560c174d073f4a10bb153ded41ada8c9
+CC-BY-4.0 - https://creativecommons.org/licenses/by/4.0/
+Source GLB: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/toyota-camry.glb
+
+metro-taxi: "Toyota Camry 40" by Ford mondeo (@tnikita)
+https://sketchfab.com/3d-models/560c174d073f4a10bb153ded41ada8c9
+CC-BY-4.0 - https://creativecommons.org/licenses/by/4.0/
+Source GLB: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/toyota-camry.glb
+
+city-sedan: "Ford Focus Sedan" by Luquita (@speedmodel)
+https://sketchfab.com/3d-models/ed2e9355b8a64e6a8700973df1a5b8f0
+CC-BY-4.0 - https://creativecommons.org/licenses/by/4.0/
+Source GLB: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/ford-focus.glb
+
+compact-hatch: "1991 Honda Civic EG6" by rifdanzz
+https://sketchfab.com/3d-models/f81da34570b145deb463fa091604d251
+CC-BY-4.0 - https://creativecommons.org/licenses/by/4.0/
+Source GLB: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/honda-civic.glb
+
+urban-crossover: "2015 Hyundai Tucson" by razor24
+https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589
+CC-BY-4.0 - https://creativecommons.org/licenses/by/4.0/
+Source GLB: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/hyundai-tucson.glb
+
+passenger-van: "Passenger van with side windows" by Innerscene
+https://www.innerscene.com/tools/library/3d-parts/passenger-van-with-side-windows-474dd4a2
+CC0-1.0 - https://creativecommons.org/publicdomain/zero/1.0/
+Source GLB: https://raw.githubusercontent.com/mohammedemara48-code/police-command/0c303269371a42ceb804eec9e8a1f64098efd2e7/public/models/car-van.glb
+
+Adaptations: normalized dimensions and forward axes, rebased wheel pivots, material batching, game lighting, taxi livery and roof sign, meshopt compression and a distance LOD. Original authors are not affiliated with or endorsing this game.

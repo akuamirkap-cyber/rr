@@ -1,0 +1,14 @@
+SUPERGT Atelier 01
+
+Room geometry and textures: "Brutalist Interior" by vslite.
+https://sketchfab.com/3d-models/brutalist-interior-0eb40f2cb2bf4dfdbaae36095825788a
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Local source: pedrosoandre/carros, revision e51f72746a6adf84836aef63aebc2a3c4968bf05, assets/scenery/garage-brutalist-interior.glb
+Adaptation: conversion into a fitted automotive atelier, roof beams, luminaires, daylight glazing, tool cabinets, bay signage, showroom reflection probe and satin floor. Geometry and material preparation: scripts/prepare-showroom.mjs.
+
+Lighting: "Skylit Garage" HDRI by Greg Zaal, Poly Haven, CC0.
+https://polyhaven.com/a/skylit_garage
+
+Vehicle source attributions are in /assets/racers/CREDITS.txt and /assets/traffic/TRANSIT-CREDITS.txt.
+Loading artwork supplied by the user:
+https://github.com/akuamirkap-cyber/w/blob/main/1795939693663-b58e4d01-32ab-40c3-88c2-d4bb8f3b6e05-01a22658-2801-781d-afa2-d8ca35c774cc.webp

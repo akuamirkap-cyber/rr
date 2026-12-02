@@ -1,0 +1,297 @@
+/* Arcade HUD: modelled on the mobile-racer reference (score stack, route minimap, timer, speedometer). */
+.arcade-hud {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  font-family: "Barlow Condensed", "Barlow", sans-serif;
+  font-style: italic;
+  font-weight: 800;
+  --ah-green: #3dff2a;
+  --ah-cyan: #22d3ff;
+  --ah-panel: rgba(34, 44, 58, 0.86);
+  --u: clamp(0.62, calc(100vw / 1280), 1.15);
+}
+.ah-left {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: clamp(190px, 25vw, 330px);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.ah-panel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: clamp(36px, 4.6vw, 58px);
+  padding: 0 12px;
+  background: var(--ah-panel);
+  color: #f3f5f6;
+}
+.ah-panel svg {
+  flex: none;
+  width: clamp(22px, 2.6vw, 34px);
+  height: auto;
+}
+.ah-panel b {
+  font-size: clamp(26px, 3.4vw, 46px);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--ah-green);
+  font-weight: 800;
+}
+.ah-panel small {
+  align-self: flex-end;
+  padding-bottom: 8px;
+  font-size: clamp(14px, 1.6vw, 22px);
+  color: var(--ah-green);
+}
+.ah-score {
+  height: clamp(42px, 5.2vw, 66px);
+  justify-content: flex-start;
+}
+.ah-score b {
+  color: var(--ah-cyan);
+  font-size: clamp(30px, 3.9vw, 54px);
+}
+.ah-score i {
+  margin-left: auto;
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-bottom: 20px solid rgba(34, 211, 255, 0.25);
+}
+.ah-score i.on {
+  border-bottom-color: var(--ah-cyan);
+}
+.ah-row {
+  width: 78%;
+}
+.ah-gap {
+  margin-top: clamp(18px, 3vw, 40px);
+  width: 58%;
+}
+.ah-buttons {
+  display: flex;
+  gap: clamp(16px, 3vw, 44px);
+  margin-top: clamp(14px, 2.2vw, 28px);
+  pointer-events: auto;
+}
+.ah-buttons button {
+  display: grid;
+  place-items: center;
+  width: clamp(48px, 6vw, 84px);
+  height: clamp(48px, 6vw, 84px);
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.86);
+  cursor: pointer;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
+}
+.ah-buttons button svg {
+  width: 100%;
+  height: auto;
+}
+.ah-buttons button:hover {
+  color: #fff;
+}
+.ah-center {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: clamp(220px, 32vw, 420px);
+  transform: translateX(-50%);
+}
+.mm {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.mm-road {
+  fill: none;
+  stroke: rgba(205, 212, 220, 0.78);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+.mm-road.thin {
+  stroke-width: 3.5;
+  stroke: rgba(205, 212, 220, 0.5);
+}
+.mm-route {
+  fill: none;
+  stroke: #1fb6ff;
+  stroke-width: 11;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mm-arrow {
+  fill: #ffc21a;
+  stroke: #7a5a00;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.ah-right {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: clamp(200px, 25.5vw, 330px);
+}
+.ah-timer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: clamp(36px, 4.4vw, 56px);
+  padding: 0 clamp(8px, 1vw, 14px);
+  background: rgba(14, 18, 22, 0.9);
+  color: #fff;
+  border-top: 4px solid #31d83a;
+}
+.ah-timer b {
+  font-size: clamp(24px, 3.1vw, 42px);
+  font-weight: 800;
+}
+.ah-timer span {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: clamp(22px, 2.9vw, 40px);
+  font-weight: 800;
+}
+.ah-timer small {
+  font-size: clamp(11px, 1.2vw, 17px);
+}
+.ah-timer i {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background: #3dff2a;
+  max-width: 100%;
+}
+.dial {
+  display: block;
+  width: 92%;
+  margin: clamp(4px, 1vw, 14px) 0 0 auto;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.3));
+}
+.dial-track {
+  fill: none;
+  stroke: rgba(160, 170, 182, 0.52);
+  stroke-width: 22;
+}
+.dial-rim {
+  fill: none;
+  stroke: rgba(235, 238, 240, 0.28);
+  stroke-width: 5;
+}
+.dial-rpm {
+  fill: none;
+  stroke: #ff3a3a;
+  stroke-width: 5;
+}
+.dial-num {
+  fill: #f1f4f6;
+  font: italic 800 17px "Barlow Condensed", sans-serif;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  opacity: 0.92;
+}
+.dial-needle {
+  stroke: #ff9a1f;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.dial-gear {
+  fill: #fff;
+  stroke: #10151a;
+  stroke-width: 4;
+  paint-order: stroke;
+  font: italic 900 52px "Barlow Condensed", sans-serif;
+  text-anchor: middle;
+}
+.dial-speed {
+  fill: #ffc21a;
+  stroke: #3a2600;
+  stroke-width: 4;
+  paint-order: stroke;
+  font: italic 900 56px "Barlow Condensed", sans-serif;
+  text-anchor: middle;
+}
+.dial-unit {
+  fill: #ffc21a;
+  stroke: #3a2600;
+  stroke-width: 3;
+  paint-order: stroke;
+  font: italic 800 20px "Barlow Condensed", sans-serif;
+  text-anchor: middle;
+}
+.bottle-bg {
+  fill: rgba(18, 26, 36, 0.55);
+  stroke: rgba(230, 236, 240, 0.7);
+  stroke-width: 1.5;
+}
+.bottle-fill {
+  fill: #3aa8ff;
+  opacity: 0.85;
+}
+.bottle-fill.on {
+  fill: #7fe4ff;
+}
+.bottle-label {
+  fill: #fff;
+  font: italic 800 8px "Barlow Condensed", sans-serif;
+  text-anchor: middle;
+}
+
+/* Arcade mode retires the classic HUD blocks; the small tool cluster moves under the dial. */
+.race-screen[data-hud="arcade"] .race-identity,
+.race-screen[data-hud="arcade"] .score-hud,
+.race-screen[data-hud="arcade"] .car-health,
+.race-screen[data-hud="arcade"] .speed-hud,
+.race-screen[data-hud="arcade"] .race-tools .classic-only {
+  display: none !important;
+}
+.race-screen[data-hud="arcade"] .race-topbar {
+  top: auto;
+  bottom: auto;
+  left: auto;
+  right: 10px;
+  padding: 0;
+  background: none;
+  width: auto;
+  top: clamp(255px, 38vw, 480px);
+  z-index: 7;
+}
+
+@media (max-width: 720px) {
+  .ah-center {
+    display: none;
+  }
+  .ah-left {
+    width: 170px;
+  }
+  .ah-row {
+    width: 100%;
+  }
+  .ah-right {
+    width: 190px;
+  }
+  .race-screen[data-hud="arcade"] .race-topbar {
+    top: 250px;
+  }
+}
+
+/* Event callouts (NEAR MISS, DRIFT, ...) sit flush against the top edge, centred. */
+.race-screen .race-callout {
+  top: 0;
+  padding: 5px 20px 7px;
+  font-size: clamp(18px, 2vw, 25px);
+  white-space: nowrap;
+  z-index: 8;
+  border-radius: 0 0 6px 6px;
+  pointer-events: none;
+}

@@ -1,0 +1,59 @@
+HOTLINE / STREET COLLECTION
+
+Nissan GTR R34 Skyline | GT-R Skyline
+Pooya_dh (https://sketchfab.com/Pooya_dh)
+https://sketchfab.com/3d-models/nissan-gtr-r34-skyline-gt-r-skyline-5eed440cfd094c5a8fdc9929eb43ab02
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Source: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/nissan-gtr-r34.glb
+Adaptation: Uniform fit inside the 4.14 x 1.90 m Group B chassis envelope; grounded contact patches, four wheel pivots, clearcoat PBR, optimized textures.
+
+Toyota Supra mk4
+Black Snow (https://sketchfab.com/BlackSnow02)
+https://sketchfab.com/3d-models/toyota-supra-mk4-8bebdee25b774067929bb33e648533ac
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Source: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/toyota-supra-mk4.glb
+Adaptation: Uniform fit inside the 4.14 x 1.90 m Group B chassis envelope; grounded contact patches, four wheel pivots, clearcoat PBR, optimized textures.
+
+Ferrari f40
+Black Snow (https://sketchfab.com/BlackSnow02)
+https://sketchfab.com/3d-models/ferrari-f40-52a66c41cfcd4f999fb1b1c49bf24d70
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Source: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/ferrari-f40.glb
+Adaptation: Uniform fit inside the 4.14 x 1.90 m Group B chassis envelope; grounded contact patches, four wheel pivots, clearcoat PBR, optimized textures.
+
+Porsche 911 GT3
+ChevroletSS (https://sketchfab.com/ChevroletSS)
+https://sketchfab.com/3d-models/porsche-911-gt3-78d5c47ab2554c2592b7e499179a0792
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Source: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/porsche-911-gt3.glb
+Adaptation: Uniform fit inside the 4.14 x 1.90 m Group B chassis envelope; grounded contact patches, four wheel pivots, clearcoat PBR, optimized textures.
+
+2013 Lamborghini Aventador lp700-4 Roadster
+_Sheep19 (https://sketchfab.com/shobhit190401)
+https://sketchfab.com/3d-models/2013-lamborghini-aventador-lp700-4-roadster-dbd3e2ccdc2748af957c34310163d848
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Source: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/lamborghini-aventador-lp700-4.glb
+Adaptation: Uniform fit inside the 4.14 x 1.90 m Group B chassis envelope; grounded contact patches, four wheel pivots, clearcoat PBR, optimized textures.
+
+2023 Bugatti Chiron Profilee
+DisneyCars (https://sketchfab.com/supercarmodels)
+https://sketchfab.com/3d-models/2023-bugatti-chiron-profilee-6da5092ee455446cb050e4c6b4a3ac05
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Source: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/bugatti-chiron.glb
+Adaptation: Uniform fit inside the 4.14 x 1.90 m Group B chassis envelope; grounded contact patches, four wheel pivots, clearcoat PBR, optimized textures.
+
+2000 Jaguar XJ Sport (X308 XJ8)
+Fishboe (https://sketchfab.com/ministephen)
+https://sketchfab.com/3d-models/2000-jaguar-xj-sport-x308-xj8-192011ef37994e8ca2f09cd1d73ca166
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Source: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/jaguar-xj-sport.glb
+Adaptation: Individual real-scale public vehicle chassis; grounded contact patches, four wheel pivots, clearcoat PBR, optimized textures. Passenger cabin extended by 3.06 m.
+
+Mercedes-Benz Sprinter
+Savelliy 07 (https://sketchfab.com/savelliy07)
+https://sketchfab.com/3d-models/mercedes-benz-sprinter-152f62800be34652af0545487129ca2e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Source: https://raw.githubusercontent.com/pedrosoandre/carros/e51f72746a6adf84836aef63aebc2a3c4968bf05/assets/mercedes-benz-sprinter.glb
+Adaptation: Individual real-scale public vehicle chassis; grounded contact patches, four wheel pivots, clearcoat PBR, optimized textures.
+
+All trademarks belong to their respective owners. Unofficial fan-made game.

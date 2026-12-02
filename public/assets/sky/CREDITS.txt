@@ -1,0 +1,4 @@
+Sky: "Kloppenheim 06 (Pure Sky)" HDRI by Greg Zaal, Poly Haven (https://polyhaven.com/a/kloppenheim_06_puresky), CC0.
+Used as the golden-hour sky and as the PMREM reflection probe of the New York Expressway scenery.
+Skyline, Empire State, Chrysler, One WTC, Statue of Liberty, suspension bridge, barriers and signage are procedural GLB-style meshes built in code
+(src/hotline/arenas/nyc-street/game/highway*.ts). Taxis and traffic come from the bundled civilian GLB fleet.
